@@ -44,3 +44,9 @@ En casa monto y audito lo que luego uso en el trabajo.
 ### Certificaciones
 
 Cisco Introduction to Cybersecurity · Cisco Networking Basics · EF SET English B1
+
+### Logros de GitHub
+
+[![Quickdraw](https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png)](https://github.com/ivanvivartirado?achievement=quickdraw&tab=achievements)
+
+[Ver todos los logros en GitHub](https://github.com/ivanvivartirado?tab=achievements)
